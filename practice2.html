@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Control</title>
+</head>
+
+<body style="text-align:center; background-color:#f0fff4;">
+
+<h2>!Customize the Cat Text!</h2>
+
+<p id="text" style="border: 3px solid black; padding:10px;">
+This is a cute kitty paragraph!
+</p>
+
+<br>
+
+R: <input type="number" id="r"><br>
+G: <input type="number" id="g"><br>
+B: <input type="number" id="b"><br>
+Border Width: <input type="number" id="width"><br><br>
+
+<button onclick="changeStyle()">Apply</button>
+
+<script>
+function changeStyle() {
+    let r = document.getElementById("r").value;
+    let g = document.getElementById("g").value;
+    let b = document.getElementById("b").value;
+    let w = document.getElementById("width").value;
+
+    let color = "rgb(" + r + "," + g + "," + b + ")";
+
+    let text = document.getElementById("text");
+    text.style.color = color;
+    text.style.borderColor = color;
+    text.style.borderWidth = w + "px";
+}
+</script>
+
+</body>
+</html>
